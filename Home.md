@@ -45,9 +45,15 @@ Liczymy na feedback (czy proste, czy przegięliśmy z tymi wymaganiami). Trochę
 
 PR: Moje prośby co do menu:
 1. Pliki jako lista, możliwość ich dodawania, usuwania.
+
 2. Dodawanie plików - pojedynczo, lub wszystkie z folderu
+
 3. dwa pola do definiowania gradientu kolorów, najlepiej podgląd gradientu.
+
 4. przy każdym gradiencie definiowanie jaka liczba odpwoiada -1 a jaka +1 (własnie - gradienty mają być od -1 do +1)
+
 5. przy każdym gradiencie okienka do definiowania 3 współrzędnych wersora kierunku. + checkbox z opcją normalize (w sensie żeby normlaizowąło długosć do 1.
+
 6. 
+
 
