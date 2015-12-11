@@ -54,6 +54,14 @@ PR: Moje prośby co do menu:
 
 5. przy każdym gradiencie okienka do definiowania 3 współrzędnych wersora kierunku. + checkbox z opcją normalize (w sensie żeby normlaizowąło długosć do 1.
 
-6. 
+6. przy liczbie z punktu 4 wyliczana na podstawie danych z punktu 5 wartość maksymalna i minimalna z otrzymanych danych
+
+7. Definiowanie długości progowej, powyżej której wyświetlany jest punkt
+
+8. Definiowanie parametrów wektora - średnica, długość strzałki
+
+9. Definiowanie skalowania danych
+
+10. DO pożwyszych w pliku głównym przykłady odbierania danych please...
 
 
