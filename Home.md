@@ -65,3 +65,6 @@ PR: Moje prośby co do menu:
 10. DO pożwyszych w pliku głównym przykłady odbierania danych please...
 
 
+UI:
+- na górze menu: Add..., Video Export
+- menu kontekstowe: Move, Edit, Bring forward/backward
